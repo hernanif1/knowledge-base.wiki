@@ -7,14 +7,16 @@
 
 #### To pass the exam:
 - [ ] AWS Global Infrastrictire
-- [ ] Analytics
-- [ ] Management & Governance
-- [ ] Migration & Transfer
 - [ ] Compute
 - [ ] Security, Identity & Compliance
 - [ ] Network & Content Delivery
 - [ ] Storage
 - [ ] Databases
+
+Less important:
+- [ ] Migration & Transfer
 - [ ] Machine Learning
 - [ ] Desktop & App Streaming
+- [ ] Management & Governance
+- [ ] Analytics
  

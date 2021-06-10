@@ -5,7 +5,7 @@
 - Edge locations - endpoints for AWS used for caching content (cloudFront - Amazon's content delivery Networl CDN)
 
 
--- To pass the exam:
+#### To pass the exam:
 - [ ] AWS Global Infrastrictire
 - [ ] Analytics
 - [ ] Management & Governance

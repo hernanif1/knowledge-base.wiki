@@ -5,7 +5,7 @@
 * Region - is 2 or more Availability Zones
 * Edge locations - endpoints for AWS used for caching content (cloudFront - Amazon's content delivery Networl CDN)
 * VPC - Virtual Private clouse - service inside Networking Services
-* IAM - Identity Acess Management
+* IAM 101 - Identity Acess Management - manage level of users access to the AWS Console
 
 ***
 
@@ -23,4 +23,10 @@ Less important:
 - [ ] Desktop & App Streaming
 - [ ] Management & Governance
 - [ ] Analytics
- 
+
+
+### IAM 101
+* Centralised control of AWS account
+* Shared access to AWS account
+* Granular Permissions
+* Identity federation (including Active Directory (user windows), Facebook, Linkeding etc..) - external login button from 3th parties companies 

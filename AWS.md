@@ -1,4 +1,4 @@
-### AWS Solutions Architect Exam
+## AWS Solutions Architect Exam
 
 * Link to schedule an exam: [https://www.aws.training/Certification](https://www.aws.training/Certification)
 * Availabity zone -> is a Data center or if they are close to each other they might be 1 availability zone
@@ -9,7 +9,7 @@
 
 ***
 
-#### To pass the exam:
+### To pass the exam:
 - [ ] AWS Global Infrastrictire
 - [ ] Compute
 - [ ] Security, Identity & Compliance
@@ -25,8 +25,26 @@ Less important:
 - [ ] Analytics
 
 
+***
+
 ### IAM 101
 * Centralised control of AWS account
 * Shared access to AWS account
 * Granular Permissions
-* Identity federation (including Active Directory (user windows), Facebook, Linkeding etc..) - external login button from 3th parties companies 
+* Identity federation (including Active Directory (user windows), Facebook, Linkeding etc..) - login with external credentials
+* Multifactor Authentication
+* Temporary access for user/devices and services where necessary
+* Setup own password rotation policy (when users needs to change their passwords)
+* Integrates with different AWS services
+* Supports PCI Dss Compliance (integration with crédit card related)
+
+#### Terminologies:
+* Users - people, employees or organization
+* Groups - A collection of users - Each user inheirt the permission of the group
+* Policies - aka Policy documents. Json that gives permissions as what User/Group/Role is able to do
+* Roles - Roles that assign to AWS Resources (allows communication between services)
+
+
+
+
+

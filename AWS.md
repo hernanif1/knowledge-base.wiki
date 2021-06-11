@@ -25,6 +25,10 @@ Less important:
 - [ ] Analytics
 
 
+STEPS: 
+- [ ] create user, set policies, group and roles to get acess Id and secrety key
+- [ ] create billing alarm 
+
 ***
 
 ### IAM 101

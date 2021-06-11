@@ -44,7 +44,7 @@ Less important:
 * Policies - aka Policy documents. Json that gives permissions as what User/Group/Role is able to do
 * Roles - Roles that assign to AWS Resources (allows communication between services)
 
-
+* best practices to not user root user with admin 
 
 
 

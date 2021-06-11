@@ -10,7 +10,7 @@
 ***
 
 ### To pass the exam:
-- [ ] AWS Global Infrastrictire
+- [ ] AWS Global infrastructure
 - [ ] Compute
 - [ ] Security, Identity & Compliance
 - [ ] Network & Content Delivery

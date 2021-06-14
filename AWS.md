@@ -51,4 +51,23 @@ STEPS:
 * best practices to not user root user with admin 
 
 
+### S3 - Simple Storage Service - Object based
+* Files from 0 - 5TB 
+* Unlimited space
+* Files storage in buckets
+* Tiered storage available
+* Lifecycle management
+* Versioning
+* Encryptation
+* MFA Delete
+* Data security through Policies and Access Control Lists
 
+
+#### S3 Standard  - 
+#### S3 IA (infrequent access) - costs by retrieval fee
+#### S3 IA One Zone - very low costs
+#### S3 Inteligent tiering - based on IA move the s3 type based on your usage
+#### S3 Glacier - archiving files (maybe govern regulations) - retrieve from minutes to hours
+#### S3 Glacier Deep archive - retrive time of 12 hours, the lowest cost possible
+
+ 

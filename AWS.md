@@ -61,7 +61,7 @@ STEPS:
 * Encryptation
 * MFA Delete
 * Data security through Policies and Access Control Lists
-
+* Amazon transfer acceleration - transfer between buckets between regions 
 
 #### S3 Standard  - 
 #### S3 IA (infrequent access) - costs by retrieval fee
@@ -70,4 +70,11 @@ STEPS:
 #### S3 Glacier - archiving files (maybe govern regulations) - retrieve from minutes to hours
 #### S3 Glacier Deep archive - retrive time of 12 hours, the lowest cost possible
 
+
  
+S3 charges
+* Based on size
+* by requests
+* by tiering
+* by region replication
+* 

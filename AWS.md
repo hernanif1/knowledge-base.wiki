@@ -65,14 +65,23 @@ STEPS:
 
 #### S3 Standard  - 
 #### S3 IA (infrequent access) - costs by retrieval fee
-#### S3 IA One Zone - very low costs
+#### S3 IA One Zone - same as IA by just in one zone - very low costs 
 #### S3 Inteligent tiering - based on IA move the s3 type based on your usage
 #### S3 Glacier - archiving files (maybe govern regulations) - retrieve from minutes to hours
 #### S3 Glacier Deep archive - retrive time of 12 hours, the lowest cost possible
 
+- S3 key fundamentals
+* Key - name of the object
+* Value (the sequence of bytes - the file)
+* Version ID
+* Metadata - info about the stored data
+* Subresources (Access control lists - permissions, torrent)
+* Read after write consistency for first PUTS of new objects
+* Eventual consistency for overwrite (PUTS and DELETES) - take some time to propagate
+* 99,99% availabitiy, 99,9999999999% durability designed to sustain the loss of 2 facilities concurrently
 
- 
-S3 charges
+
+- S3 charges
 * Based on size
 * by requests
 * by tiering

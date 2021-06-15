@@ -77,4 +77,4 @@ S3 charges
 * by requests
 * by tiering
 * by region replication
-* 
+* by type

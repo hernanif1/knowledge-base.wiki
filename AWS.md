@@ -62,6 +62,7 @@ STEPS:
 * MFA Delete
 * Data security through Policies and Access Control Lists
 * Amazon transfer acceleration - transfer between buckets between regions 
+* buckets are private by default
 
 #### S3 Standard  - 
 #### S3 IA (infrequent access) - costs by retrieval fee
@@ -80,10 +81,14 @@ STEPS:
 * Eventual consistency for overwrite (PUTS and DELETES) - take some time to propagate
 * 99,99% availabitiy, 99,9999999999% durability designed to sustain the loss of 2 facilities concurrently
 
-
 - S3 charges
-* Based on size
-* by requests
+* Based on size (storage)
+* by requests and data retrievals
 * by tiering
 * by region replication
 * by type
+
+- Restricting Bucket Access
+* bucket policies
+* Object policies
+* IAM Policies to Users & Groups 
